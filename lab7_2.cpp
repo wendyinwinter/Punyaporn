@@ -12,7 +12,7 @@ int main(){
         if (n%2 == 0) even++;
         else odd++;
         
-        cout <<  "Enter an interger: ";
+        cout <<  "Enter an integer: ";
         cin >> n;
     }
     
